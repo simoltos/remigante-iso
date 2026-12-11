@@ -263,7 +263,7 @@ jobs:
 
       - name: Fetch the ISO
         if: needs.trust.outputs.trusted == 'true'
-        uses: namespace-actions/download-artifact@7cbad919e4b0e09f17e9d6311a444ff002992b5b # v2.0.1
+        uses: namespace-actions/download-artifact@fbf216ada51833b8c5b42f629ca2191ed520a111 # v3.0.0
         with:
           name: iso-${{ github.run_id }}-x86_64
 
@@ -461,7 +461,7 @@ jobs:
 
       - name: Fetch the ISO
         if: needs.trust.outputs.trusted == 'true'
-        uses: namespace-actions/download-artifact@7cbad919e4b0e09f17e9d6311a444ff002992b5b # v2.0.1
+        uses: namespace-actions/download-artifact@fbf216ada51833b8c5b42f629ca2191ed520a111 # v3.0.0
         with:
           name: iso-${{ github.run_id }}-x86_64
 
@@ -563,7 +563,7 @@ jobs:
           persist-credentials: false
 
       - name: Fetch the ISO
-        uses: namespace-actions/download-artifact@7cbad919e4b0e09f17e9d6311a444ff002992b5b # v2.0.1
+        uses: namespace-actions/download-artifact@fbf216ada51833b8c5b42f629ca2191ed520a111 # v3.0.0
         with:
           name: iso-${{ github.run_id }}-aarch64
 
